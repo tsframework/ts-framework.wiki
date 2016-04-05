@@ -1,1 +1,1 @@
-Welcome to the ts-framework wiki!
+Gerando wiki ts-framework!
