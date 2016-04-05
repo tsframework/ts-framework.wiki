@@ -1,1 +1,1 @@
-Welcome to the ts-framework wiki!
+teste ts-framework wiki!
